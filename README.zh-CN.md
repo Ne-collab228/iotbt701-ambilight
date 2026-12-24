@@ -67,3 +67,7 @@ src/                 源码：AmbilightOT GUI、命令行 ledctl、BLE 扫描器
   只接受一个 GATT 客户端。
 - 关闭控制程序后灯带保持最近颜色，遥控器继续可用；不会对设备行为造成
   其他持久影响。
+
+## Android
+
+手机屏幕氛围灯：[android/](android/README.md)（说明为俄语）。可编译并通过逻辑测试；尚未在手机与灯带上实测。

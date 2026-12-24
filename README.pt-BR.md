@@ -71,3 +71,7 @@ src/                 fontes: GUI AmbilightOT, ledctl de console, scanner BLE,
   ferramenta do PC mantém o enlace; a fita aceita **um único** cliente GATT.
 - Fechar o programa de controle deixa a última cor na fita e devolve o controle
   remoto; nada além do comportamento normal do dispositivo é alterado.
+
+## Android
+
+Ambilight pela tela do celular: [android/](android/README.md) (instruções em russo). Compila e passa nos testes de lógica; ainda não testado em um celular com a fita.

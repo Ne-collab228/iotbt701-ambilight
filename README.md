@@ -75,3 +75,7 @@ the Settings box: Русский / English / Español / 中文 / Português (BR)
   the strip accepts **one** GATT client.
 - Closing the control program leaves the last colour on the strip and returns the
   remote control; nothing is persisted beyond the usual device behaviour.
+
+## Android
+
+Ambilight from the phone screen: [android/](android/README.md) (instructions in Russian). Builds and passes logic tests; not yet tested on a phone with the strip.

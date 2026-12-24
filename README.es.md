@@ -73,3 +73,7 @@ src/                 fuentes: GUI AmbilightOT, ledctl de consola, escáner BLE,
 - Cerrar el programa de control deja el último color en la tira y devuelve el
   control remoto; no se altera nada más del comportamiento normal del
   dispositivo.
+
+## Android
+
+Ambilight con la pantalla del teléfono: [android/](android/README.md) (instrucciones en ruso). Compila y supera las pruebas de lógica; aún sin probar en un teléfono con la tira.
